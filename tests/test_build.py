@@ -66,12 +66,12 @@ class BuildTests(unittest.TestCase):
                         else:
                             self.assertTrue((self.output / address.lstrip("/")).is_file())
 
-    def test_every_footer_has_all_legal_pages(self):
+    def test_every_header_has_all_legal_pages(self):
         for language in ("de", "en"):
             expected = {translations[language] for key, translations in ROUTES.items() if key != "home"}
             for translations in ROUTES.values():
                 file = self.output / translations[language].lstrip("/") / "index.html"
-                footer = file.read_text(encoding="utf-8").split("<footer", 1)[1]
+                header = file.read_text(encoding="utf-8").split("<header", 1)[1].split("</header>", 1)[0]
                 page = HTMLParser()
                 hrefs = set()
 
@@ -80,5 +80,16 @@ class BuildTests(unittest.TestCase):
                         hrefs.add(dict(attrs)["href"])
 
                 page.handle_starttag = collect
-                page.feed(footer)
+                page.feed(header)
                 self.assertTrue(expected.issubset(hrefs))
+
+    def test_home_uses_screenshots_for_its_language(self):
+        for language, route in ROUTES["home"].items():
+            with self.subTest(language=language):
+                page = Page(self.output / route.lstrip("/") / "index.html")
+                screenshots = [attrs["src"] for tag, attrs in page.elements
+                               if tag == "img" and attrs["src"].endswith(".webp")]
+                self.assertEqual(screenshots, [
+                    f"/assets/timetable-android-{language}.webp",
+                    f"/assets/timetable-desktop-{language}.webp",
+                ])

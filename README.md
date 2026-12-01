@@ -1,6 +1,6 @@
 # Planstunde website
 
-German and English landing pages for Planstunde, an independent app for students whose schools use All4Schools. The site uses real app screenshots with fictional school data.
+German and English landing pages for Planstunde, an independent app for students whose schools use All4Schools. The app supports timetables and absences. The site shows real app screenshots with fictional school data in the selected language.
 
 ## Local preview
 

@@ -2,6 +2,7 @@
 {% block content %}
   <section class="shell hero" aria-labelledby="headline">
     <div class="hero-copy">
+      <p class="portal-scope">{{ page.portal_scope }}</p>
       <h1 id="headline">{{ page.headline }} <span>{{ page.headline_accent }}</span></h1>
       <p class="lead">{{ page.intro }}</p>
       <a class="button" href="#app">{{ page.cta }} <span aria-hidden="true">↓</span></a>
@@ -10,7 +11,7 @@
     <figure class="phone-figure">
       <div class="phone-stage">
         <div class="phone">
-          <img src="/assets/timetable-android.webp" alt="{{ page.android_alt }}" width="800" height="1518" fetchpriority="high">
+          <img src="/assets/timetable-android-{{ lang }}.webp" alt="{{ page.android_alt }}" width="800" height="1518" fetchpriority="high">
         </div>
       </div>
       <figcaption>{{ page.android_caption }}</figcaption>
@@ -28,6 +29,12 @@
           </section>
         {% endfor %}
       </div>
+      <section class="community-note" aria-labelledby="community-title">
+        <h3 id="community-title">{{ page.community_heading }}</h3>
+        <p>{{ page.community_text }}</p>
+        <p>{{ page.community_privacy }}</p>
+        <a href="mailto:{{ provider.email }}">{{ page.community_action }}</a>
+      </section>
     </div>
   </section>
 
@@ -41,7 +48,7 @@
       </ul>
     </div>
     <figure class="desktop-figure">
-      <img src="/assets/timetable-desktop.webp" alt="{{ page.desktop_alt }}" width="1080" height="665" loading="lazy" decoding="async">
+      <img src="/assets/timetable-desktop-{{ lang }}.webp" alt="{{ page.desktop_alt }}" width="1080" height="665" loading="lazy" decoding="async">
       <figcaption>{{ page.desktop_caption }}</figcaption>
     </figure>
   </section>
@@ -60,6 +67,20 @@
           </li>
         {% endfor %}
       </ol>
+    </div>
+  </section>
+  <section class="shell project-section" aria-labelledby="project-title">
+    <h2 id="project-title">{{ page.project_heading }}</h2>
+    <div class="feature-grid project-grid">
+      {% for item in page.project %}
+        <section class="feature">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.text }}</p>
+          {% if item.get("link_url") %}
+            <p><a href="{{ item.link_url }}">{{ item.link_text }}</a></p>
+          {% endif %}
+        </section>
+      {% endfor %}
     </div>
   </section>
 {% endblock %}

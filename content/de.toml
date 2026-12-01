@@ -9,17 +9,22 @@ independent = "Eine unabhängige App für All4Schools."
 draft = "Entwurf für die Designvorschau"
 country = "Deutschland"
 
+[common.header_legal]
+imprint = "Impressum"
+privacy = "Datenschutz"
+terms = "Nutzungsbedingungen"
+
 [home]
 title = "Stundenplan und Vertretungen"
 description = "Planstunde zeigt dir Stundenplan, Vertretungen und Fehlzeiten aus dem All4Schools-Portal deiner Schule."
 headline = "Dein Schultag."
 headline_accent = "Auf einen Blick."
-intro = "Stundenplan, Vertretungen und Fehlzeiten an einem Ort. Planstunde verbindet sich direkt mit dem All4Schools-Portal deiner Schule."
+intro = "Stundenplan, Vertretungen und Fehlzeiten direkt aus dem All4Schools-Portal deiner Schule."
 cta = "App ansehen"
 availability = "Öffentliche Downloads folgen."
 android_alt = "Android-Tagesansicht mit einer Raumänderung für Englisch und einem Unterrichtsausfall in Physik."
 android_caption = "Tagesansicht auf Android mit Beispieldaten"
-features_heading = "Was du in Planstunde siehst"
+features_heading = "Was Planstunde heute kann"
 desktop_heading = "Die Woche im Blick."
 desktop_text = "Auf großen Bildschirmen stehen Woche und Tagesplan nebeneinander. Wähle einen Tag und sieh sofort, welche Stunden sich geändert haben."
 key_label = "Beispiele für Änderungen"
@@ -27,8 +32,15 @@ changed = "Raum geändert"
 cancelled = "Stunde fällt aus"
 desktop_alt = "Desktop-Ansicht mit Wochentagen links und dem Stundenplan für Montag rechts."
 desktop_caption = "Wochenübersicht am Desktop mit Beispieldaten"
-setup_heading = "Passt Planstunde zu deiner Schule?"
-setup_intro = "Du brauchst ein eigenes Schulkonto bei All4Schools. Welche Funktionen du siehst, hängt davon ab, was deine Schule freigeschaltet hat."
+setup_heading = "So verbindest du dein Schulkonto"
+setup_intro = "Du brauchst ein eigenes All4Schools-Schulkonto. Welche Daten du siehst, hängt davon ab, was deine Schule freigeschaltet hat."
+
+portal_scope = "Ausschließlich für All4Schools"
+community_heading = "Weitere Funktionen brauchen deine Hilfe"
+community_text = "Derzeit unterstützt Planstunde nur Stundenpläne und Fehlzeiten. Noten und weitere Portalbereiche fehlen noch. Sag uns, welche All4Schools-Funktionen deine Schule anbietet und was dir in der App fehlt."
+community_privacy = "Bitte behalte deine Zugangsdaten, Anmeldecodes und Schulunterlagen für dich."
+community_action = "Fehlende Funktion vorschlagen"
+project_heading = "Hinter dem Projekt"
 
 [[home.features]]
 title = "Änderungen sehen"
@@ -38,10 +50,6 @@ text = "Ausfälle, Vertretungen und Raumwechsel sind direkt im Stundenplan geken
 title = "Fehlzeiten prüfen"
 text = "Sieh nach, welche Fehlzeiten deine Schule erfasst hat und welche bereits entschuldigt sind."
 
-[[home.features]]
-title = "Deinen Plan anpassen"
-text = "Wähle Fachfarben, Sprache, Darstellung und Kontraste so, wie sie dir beim Lesen helfen."
-
 [[home.steps]]
 title = "Schule auswählen"
 text = "Wähle deine Schule aus der Liste oder gib die Adresse ihres All4Schools-Portals ein."
@@ -49,6 +57,20 @@ text = "Wähle deine Schule aus der Liste oder gib die Adresse ihres All4Schools
 [[home.steps]]
 title = "Mit deinem Schulkonto anmelden"
 text = "Die App meldet dich direkt bei deinem Schulportal an. Wenn du möchtest, kannst du den Zugang verschlüsselt auf deinem Gerät speichern."
+
+[[home.project]]
+title = "Open Source"
+text = "Die App steht unter der GNU AGPL. Der Quellcode dieser Website ist öffentlich zugänglich."
+link_url = "https://github.com/EchterAlsFake/planstunde-website"
+link_text = "Website-Quellcode ansehen"
+
+[[home.project]]
+title = "Datenschutzfreundlich"
+text = "Die App verbindet sich direkt mit All4Schools. Gespeicherte Zugangsdaten bleiben verschlüsselt auf deinem Gerät."
+
+[[home.project]]
+title = "Selbst gehostet"
+text = "Die öffentliche Website und optionale Projektdienste sind für den Betrieb auf eigenen Servern ausgelegt, unabhängig von Big-Tech-Hosting."
 
 [imprint]
 title = "Impressum"

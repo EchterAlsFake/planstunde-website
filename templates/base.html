@@ -24,6 +24,11 @@
         <a href="{{ routes.home }}#funktionen">{{ content.common.features }}</a>
         <a href="{{ routes.home }}#einrichtung">{{ content.common.setup }}</a>
       </nav>
+      <nav class="header-legal" aria-label="{{ content.common.legal }}">
+        {% for name in ('imprint', 'privacy', 'terms') %}
+          <a href="{{ routes[name] }}"{% if name == key %} aria-current="page"{% endif %}>{{ content.common.header_legal[name] }}</a>
+        {% endfor %}
+      </nav>
       <nav class="languages" aria-label="{{ content.common.language }}">
         {% for language, name in (('de', 'Deutsch'), ('en', 'English')) %}
           {% if language == lang %}
@@ -47,11 +52,6 @@
         </a>
         <p>{{ content.common.independent }}</p>
       </div>
-      <nav class="footer-nav" aria-label="{{ content.common.legal }}">
-        {% for name in ('imprint', 'privacy', 'terms') %}
-          <a href="{{ routes[name] }}"{% if name == key %} aria-current="page"{% endif %}>{{ content[name].title }}</a>
-        {% endfor %}
-      </nav>
     </div>
   </footer>
 </body>

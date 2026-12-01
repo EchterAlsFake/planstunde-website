@@ -9,17 +9,22 @@ independent = "An independent app for All4Schools."
 draft = "Draft for the design preview"
 country = "Germany"
 
+[common.header_legal]
+imprint = "Imprint"
+privacy = "Privacy policy"
+terms = "Terms of use"
+
 [home]
 title = "Timetable and substitutions"
 description = "See your timetable, substitutions and absences from your school's All4Schools portal in Planstunde."
 headline = "Your school day."
 headline_accent = "At a glance."
-intro = "Timetable, substitutions and absences in one place. Planstunde connects directly to your school’s All4Schools portal."
+intro = "Timetable, substitutions and absences straight from your school’s All4Schools portal."
 cta = "See the app"
 availability = "Public downloads are coming."
 android_alt = "Android daily agenda showing an English room change and a cancelled physics lesson."
 android_caption = "Daily agenda on Android with sample data"
-features_heading = "What you can see in Planstunde"
+features_heading = "What Planstunde supports today"
 desktop_heading = "See the week ahead."
 desktop_text = "On wider screens, the week and daily agenda sit side by side. Pick a day to see which lessons have changed."
 key_label = "Examples of lesson changes"
@@ -27,8 +32,15 @@ changed = "Room changed"
 cancelled = "Lesson cancelled"
 desktop_alt = "Desktop timetable with weekdays on the left and Monday’s agenda on the right."
 desktop_caption = "Week view on desktop with sample data"
-setup_heading = "Will it work with your school?"
-setup_intro = "You need your own All4Schools account. The features you can see depend on what your school has enabled."
+setup_heading = "Connect your school account"
+setup_intro = "You need your own All4Schools school account. The information you see depends on what your school has enabled."
+
+portal_scope = "Exclusively for All4Schools"
+community_heading = "Help us add more features"
+community_text = "Planstunde currently covers only timetables and absences. Grades and other portal features are still missing. Tell us which All4Schools features your school offers and what you’d like to see in the app."
+community_privacy = "Please keep your passwords, sign-in codes and school records private."
+community_action = "Suggest a missing feature"
+project_heading = "Behind the project"
 
 [[home.features]]
 title = "See what changed"
@@ -38,10 +50,6 @@ text = "Cancellations, substitutions and room changes are marked directly in you
 title = "Check your absences"
 text = "See which absences your school has recorded and which have already been excused."
 
-[[home.features]]
-title = "Make the timetable yours"
-text = "Choose subject colors, language, appearance and contrast settings that make it easier for you to read."
-
 [[home.steps]]
 title = "Choose your school"
 text = "Pick your school from the list or enter the address of its All4Schools portal."
@@ -49,6 +57,20 @@ text = "Pick your school from the list or enter the address of its All4Schools p
 [[home.steps]]
 title = "Sign in with your school account"
 text = "The app signs you in directly to your school portal. You can choose to save your sign-in on your device in encrypted storage."
+
+[[home.project]]
+title = "Open source"
+text = "The app is licensed under the GNU AGPL. The source code for this website is publicly available."
+link_url = "https://github.com/EchterAlsFake/planstunde-website"
+link_text = "View the website source"
+
+[[home.project]]
+title = "Privacy-friendly"
+text = "The app connects directly to All4Schools. Saved sign-in details stay encrypted on your device."
+
+[[home.project]]
+title = "Self-hosted"
+text = "The public site and optional project services are designed to run on our own servers, independently of Big Tech hosting."
 
 [imprint]
 title = "Imprint"
