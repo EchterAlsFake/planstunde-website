@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>{{ page.title }} · Planstunde</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="alternate" hreflang="{{ alternate }}" href="{{ locale_routes[alternate] }}">
+  <link rel="icon" href="/assets/planstunde.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ content.common.skip }}</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="{{ routes.home }}">
+        <img src="/assets/planstunde.svg" alt="" width="34" height="34">
+        Planstunde
+      </a>
+      <nav class="site-nav" aria-label="{{ content.common.navigation }}">
+        <a href="{{ routes.home }}#funktionen">{{ content.common.features }}</a>
+        <a href="{{ routes.home }}#einrichtung">{{ content.common.setup }}</a>
+      </nav>
+      <nav class="languages" aria-label="{{ content.common.language }}">
+        {% for language, name in (('de', 'Deutsch'), ('en', 'English')) %}
+          {% if language == lang %}
+            <span lang="{{ language }}" aria-current="true"><span class="sr-only">{{ name }}</span><span aria-hidden="true">{{ language | upper }}</span></span>
+          {% else %}
+            <a href="{{ locale_routes[language] }}" lang="{{ language }}" hreflang="{{ language }}" aria-label="{{ language | upper }} ({{ name }})">{{ language | upper }}</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <div>
+        <a class="brand" href="{{ routes.home }}">
+          <img src="/assets/planstunde.svg" alt="" width="28" height="28">
+          Planstunde
+        </a>
+        <p>{{ content.common.independent }}</p>
+      </div>
+      <nav class="footer-nav" aria-label="{{ content.common.legal }}">
+        {% for name in ('imprint', 'privacy', 'terms') %}
+          <a href="{{ routes[name] }}"{% if name == key %} aria-current="page"{% endif %}>{{ content[name].title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="shell legal-layout">
+    <nav class="legal-nav" aria-label="{{ content.common.legal }}">
+      {% for name in ('imprint', 'privacy', 'terms') %}
+        <a href="{{ routes[name] }}"{% if name == key %} aria-current="page"{% endif %}>{{ content[name].title }}</a>
+      {% endfor %}
+    </nav>
+    <article class="legal-document">
+      <h1>{{ page.title }}</h1>
+      <p class="draft-note">{{ content.common.draft }}</p>
+      <p class="legal-intro">{{ page.intro }}</p>
+      {% if key != "terms" %}
+        <section aria-labelledby="provider">
+          <h2 id="provider">{{ page.provider_heading }}</h2>
+          <address>
+            <strong>{{ provider.name }}</strong><br>
+            {{ provider.street }}<br>
+            {{ provider.city }}<br>
+            {{ content.common.country }}
+          </address>
+          <p>
+            <a href="mailto:{{ provider.email }}">{{ provider.email }}</a><br>
+            <a href="tel:{{ provider.phone_uri }}">{{ provider.phone }}</a>
+          </p>
+          {% if key == "imprint" %}
+            <p>{{ page.vat_label }} <strong>{{ provider.vat }}</strong></p>
+          {% endif %}
+        </section>
+      {% endif %}
+      {% for section in page.sections %}
+        <section aria-labelledby="{{ section.id }}">
+          <h2 id="{{ section.id }}">{{ section.heading }}</h2>
+          {% for paragraph in section.paragraphs %}
+            <p>{{ paragraph }}</p>
+          {% endfor %}
+          {% if section.get("link_url") %}
+            <p><a href="{{ section.link_url }}">{{ section.link_text }}</a></p>
+          {% endif %}
+        </section>
+      {% endfor %}
+    </article>
+  </div>
+{% endblock %}

@@ -1,0 +1,123 @@
+[common]
+skip = "Zum Inhalt"
+navigation = "Hauptnavigation"
+features = "Funktionen"
+setup = "Einrichtung"
+language = "Sprache"
+legal = "Rechtliche Informationen"
+independent = "Eine unabhängige App für All4Schools."
+draft = "Entwurf für die Designvorschau"
+country = "Deutschland"
+
+[home]
+title = "Stundenplan und Vertretungen"
+description = "Planstunde zeigt dir Stundenplan, Vertretungen und Fehlzeiten aus dem All4Schools-Portal deiner Schule."
+headline = "Dein Schultag."
+headline_accent = "Auf einen Blick."
+intro = "Stundenplan, Vertretungen und Fehlzeiten an einem Ort. Planstunde verbindet sich direkt mit dem All4Schools-Portal deiner Schule."
+cta = "App ansehen"
+availability = "Öffentliche Downloads folgen."
+android_alt = "Android-Tagesansicht mit einer Raumänderung für Englisch und einem Unterrichtsausfall in Physik."
+android_caption = "Tagesansicht auf Android mit Beispieldaten"
+features_heading = "Was du in Planstunde siehst"
+desktop_heading = "Die Woche im Blick."
+desktop_text = "Auf großen Bildschirmen stehen Woche und Tagesplan nebeneinander. Wähle einen Tag und sieh sofort, welche Stunden sich geändert haben."
+key_label = "Beispiele für Änderungen"
+changed = "Raum geändert"
+cancelled = "Stunde fällt aus"
+desktop_alt = "Desktop-Ansicht mit Wochentagen links und dem Stundenplan für Montag rechts."
+desktop_caption = "Wochenübersicht am Desktop mit Beispieldaten"
+setup_heading = "Passt Planstunde zu deiner Schule?"
+setup_intro = "Du brauchst ein eigenes Schulkonto bei All4Schools. Welche Funktionen du siehst, hängt davon ab, was deine Schule freigeschaltet hat."
+
+[[home.features]]
+title = "Änderungen sehen"
+text = "Ausfälle, Vertretungen und Raumwechsel sind direkt im Stundenplan gekennzeichnet."
+
+[[home.features]]
+title = "Fehlzeiten prüfen"
+text = "Sieh nach, welche Fehlzeiten deine Schule erfasst hat und welche bereits entschuldigt sind."
+
+[[home.features]]
+title = "Deinen Plan anpassen"
+text = "Wähle Fachfarben, Sprache, Darstellung und Kontraste so, wie sie dir beim Lesen helfen."
+
+[[home.steps]]
+title = "Schule auswählen"
+text = "Wähle deine Schule aus der Liste oder gib die Adresse ihres All4Schools-Portals ein."
+
+[[home.steps]]
+title = "Mit deinem Schulkonto anmelden"
+text = "Die App meldet dich direkt bei deinem Schulportal an. Wenn du möchtest, kannst du den Zugang verschlüsselt auf deinem Gerät speichern."
+
+[imprint]
+title = "Impressum"
+description = "Anbieter und Kontakt für die Planstunde-Website."
+intro = "Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)."
+provider_heading = "Anbieter und Kontakt"
+vat_label = "Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG"
+
+[[imprint.sections]]
+id = "planstunde"
+heading = "Über Planstunde"
+paragraphs = ["Planstunde ist ein unabhängiges Projekt für Schulkonten bei All4Schools. Für Fragen zu deinem Schulkonto, zu Unterrichtsdaten oder zu Buchungen im Portal ist deine Schule der direkte Ansprechpartner. Für Fragen zur App oder Website nutze die oben genannte Kontaktadresse."]
+
+[privacy]
+title = "Datenschutzerklärung"
+description = "Informationen zum Datenschutz bei der Planstunde-Website und zur Abgrenzung zum Schulportal."
+intro = "Diese Erklärung beschreibt den vorgesehenen Betrieb der Planstunde-Website. Die Angaben zum Hosting und zur Protokollierung werden vor dem öffentlichen Start anhand der tatsächlichen Konfiguration ergänzt."
+provider_heading = "Verantwortlicher"
+
+[[privacy.sections]]
+id = "website"
+heading = "Aufruf der Website"
+paragraphs = [
+  "Beim Abrufen einer Seite verarbeitet die Serverinfrastruktur technische Verbindungsdaten wie deine IP-Adresse und die angeforderte Adresse. Das dient der Auslieferung der Website und dem Schutz vor Störungen und Missbrauch. Dafür ist Art. 6 Abs. 1 lit. f DSGVO als Rechtsgrundlage vorgesehen. Das berechtigte Interesse besteht im sicheren und zuverlässigen Betrieb der Website.",
+  "Für die öffentliche Datenschutzerklärung werden die beteiligten Hostinganbieter und Verarbeitungsorte, die Empfänger der Daten und die tatsächliche Speicherdauer etwaiger Protokolle angegeben. Die statische Vorschau ist cookie- und trackingfrei. Die Sprachwahl ergibt sich aus der aufgerufenen Seitenadresse.",
+]
+
+[[privacy.sections]]
+id = "kontakt"
+heading = "Kontakt per E-Mail"
+paragraphs = [
+  "Wenn du an die oben genannte Adresse schreibst, verarbeiten wir deine E-Mail-Adresse, den Inhalt deiner Nachricht und die für die Antwort nötigen Angaben. Die Verarbeitung dient der Bearbeitung deiner Anfrage. Sie erfolgt auf Grundlage unseres berechtigten Interesses, Anfragen zu beantworten (Art. 6 Abs. 1 lit. f DSGVO).",
+  "Die Daten bleiben so lange gespeichert, wie sie für die Bearbeitung und gegebenenfalls für gesetzliche Aufbewahrungspflichten benötigt werden. Bitte wende dich für Fragen zu deinen Schulunterlagen direkt an deine Schule.",
+]
+
+[[privacy.sections]]
+id = "app"
+heading = "Planstunde-App und Schulportal"
+paragraphs = [
+  "Bei der Anmeldung sendet die App deine Zugangsdaten direkt an das ausgewählte Schulportal. Im normalen Betrieb bleiben Stundenplan und Fehlzeiten auf deinem Gerät und bei deinem Schulportal. Wenn du den Zugang speicherst, legt die App ihn verschlüsselt auf deinem Gerät ab.",
+  "Diese Vorschau ist vom Schulportal und von den optionalen Diensten der App getrennt. Etwaige künftig aktivierte App-Dienste erhalten vor ihrer Einführung eigene Informationen zur Datenverarbeitung.",
+]
+
+[[privacy.sections]]
+id = "rechte"
+heading = "Deine Rechte"
+paragraphs = [
+  "Nach der DSGVO kannst du unter den gesetzlichen Voraussetzungen Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit verlangen. Einer Verarbeitung auf Grundlage berechtigter Interessen kannst du aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben.",
+  "Für diese Anliegen kannst du die oben genannte Kontaktadresse verwenden. Du kannst dich außerdem bei einer Datenschutzaufsichtsbehörde beschweren, etwa an deinem gewöhnlichen Aufenthaltsort, deinem Arbeitsplatz oder am Ort des mutmaßlichen Verstoßes.",
+]
+
+[terms]
+title = "Nutzungsbedingungen"
+description = "Hinweise zur Nutzung der Planstunde-App und Website."
+intro = "Diese Bedingungen betreffen die Planstunde-Website und die Nutzung der unabhängigen Planstunde-App."
+
+[[terms.sections]]
+id = "anmeldung"
+heading = "Dein Schulkonto"
+paragraphs = ["Verwende ein Schulkonto, zu dessen Nutzung du berechtigt bist. Melde dich über das Portal deiner eigenen Schule an und beachte die Vorgaben deiner Schule für den Zugang und den Umgang mit Schulunterlagen."]
+
+[[terms.sections]]
+id = "unterricht"
+heading = "Verbindliche Schulangaben"
+paragraphs = ["Planstunde zeigt Informationen, die dein Schulportal für dein Konto bereitstellt. Greife bei dringenden oder unklaren Änderungen auf die offiziellen Mitteilungen deiner Schule zurück. Maßgeblich sind die Angaben der Schule und ihres Portals."]
+
+[[terms.sections]]
+id = "lizenz"
+heading = "Softwarelizenz"
+paragraphs = ["Planstunde ist unter der GNU Affero General Public License, Version 3 oder neuer, lizenziert. Die Rechte zur Nutzung, Weitergabe und Änderung der Software richten sich nach dieser Lizenz. Gesetzliche Rechte bleiben unberührt."]
+link_url = "https://www.gnu.org/licenses/agpl-3.0.html"
+link_text = "Lizenztext der GNU AGPL"

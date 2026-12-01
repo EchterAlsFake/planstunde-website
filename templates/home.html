@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="shell hero" aria-labelledby="headline">
+    <div class="hero-copy">
+      <h1 id="headline">{{ page.headline }} <span>{{ page.headline_accent }}</span></h1>
+      <p class="lead">{{ page.intro }}</p>
+      <a class="button" href="#app">{{ page.cta }} <span aria-hidden="true">↓</span></a>
+      <p class="availability">{{ page.availability }}</p>
+    </div>
+    <figure class="phone-figure">
+      <div class="phone-stage">
+        <div class="phone">
+          <img src="/assets/timetable-android.webp" alt="{{ page.android_alt }}" width="800" height="1518" fetchpriority="high">
+        </div>
+      </div>
+      <figcaption>{{ page.android_caption }}</figcaption>
+    </figure>
+  </section>
+
+  <section class="feature-band" id="funktionen" aria-labelledby="feature-title">
+    <div class="shell">
+      <h2 id="feature-title">{{ page.features_heading }}</h2>
+      <div class="feature-grid">
+        {% for feature in page.features %}
+          <section class="feature">
+            <h3>{{ feature.title }}</h3>
+            <p>{{ feature.text }}</p>
+          </section>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="shell desktop-section" id="app" aria-labelledby="desktop-title">
+    <div class="desktop-copy">
+      <h2 id="desktop-title">{{ page.desktop_heading }}</h2>
+      <p>{{ page.desktop_text }}</p>
+      <ul class="lesson-key" aria-label="{{ page.key_label }}">
+        <li class="status changed">{{ page.changed }}</li>
+        <li class="status cancelled">{{ page.cancelled }}</li>
+      </ul>
+    </div>
+    <figure class="desktop-figure">
+      <img src="/assets/timetable-desktop.webp" alt="{{ page.desktop_alt }}" width="1080" height="665" loading="lazy" decoding="async">
+      <figcaption>{{ page.desktop_caption }}</figcaption>
+    </figure>
+  </section>
+
+  <section class="setup-band" id="einrichtung" aria-labelledby="setup-title">
+    <div class="shell setup-layout">
+      <div>
+        <h2 id="setup-title">{{ page.setup_heading }}</h2>
+        <p>{{ page.setup_intro }}</p>
+      </div>
+      <ol class="setup-steps">
+        {% for step in page.steps %}
+          <li>
+            <h3>{{ step.title }}</h3>
+            <p>{{ step.text }}</p>
+          </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+{% endblock %}

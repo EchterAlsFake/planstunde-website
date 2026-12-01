@@ -1,0 +1,10 @@
+[project]
+name = "planstunde-website"
+version = "0.1.0"
+description = "The public website for the independent Planstunde app"
+requires-python = ">=3.14,<3.15"
+license = "AGPL-3.0-or-later"
+dependencies = ["Jinja2>=3.1.6,<4"]
+
+[tool.uv]
+package = false
