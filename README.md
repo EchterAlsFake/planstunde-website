@@ -19,4 +19,6 @@ Edit the copy in the two language files under [content](content/) and rebuild. T
 
 The public address is [planstunde.echteralsfake.me](https://planstunde.echteralsfake.me/). The [hosting overview](docs/hosting.md) describes the static site and the app endpoints that share its hostname. The build produces a sitemap, robots.txt, and German and English pages with canonical and alternate-language links.
 
-The website, logo and screenshots are covered by the [GNU Affero General Public License, version 3 or later](LICENSE). The landing-page layout and legal navigation draw on the Porn Fetch site. The icon and demo screenshots come from the Planstunde app.
+The website, Planstunde logo and app screenshots are covered by the [GNU Affero General Public License, version 3 or later](LICENSE). The landing-page layout and legal navigation draw on the Porn Fetch site. The icon and demo screenshots come from the Planstunde app.
+
+The GitHub Invertocat marks belong to GitHub, Inc. The header uses the official black and white assets to link to the public app repository. [GitHub logo assets and usage guidelines](https://brand.github.com/foundations/logo)

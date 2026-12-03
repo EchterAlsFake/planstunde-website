@@ -1,4 +1,5 @@
 [common]
+github_destination = "on GitHub"
 skip = "Skip to content"
 navigation = "Main navigation"
 features = "Features"
