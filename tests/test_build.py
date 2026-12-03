@@ -3,8 +3,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 from urllib.parse import urlsplit
+from xml.etree import ElementTree as ET
 
-from build import ROUTES, build
+from build import ORIGIN, ROUTES, build
 
 
 class Page(HTMLParser):
@@ -32,13 +33,20 @@ class BuildTests(unittest.TestCase):
                     page = Page(self.output / translations[language].lstrip("/") / "index.html")
                     self.assertIn(("html", {"lang": language}), page.elements)
                     self.assertIn(("link", {
-                        "rel": "alternate", "hreflang": alternate, "href": translations[alternate],
+                        "rel": "alternate", "hreflang": alternate, "href": ORIGIN + translations[alternate],
                     }), page.elements)
                     self.assertTrue(any(tag == "a" and attrs.get("hreflang") == alternate
                                         and attrs["href"] == translations[alternate]
                                         for tag, attrs in page.elements))
                     self.assertEqual(sum(tag == "h1" for tag, _ in page.elements), 1)
-                    self.assertIn(("meta", {"name": "robots", "content": "noindex, nofollow"}), page.elements)
+                    self.assertFalse(any("noindex" in attrs.get("content", "").lower() for _, attrs in page.elements))
+                    self.assertIn(("link", {"rel": "canonical", "href": ORIGIN + translations[language]}), page.elements)
+
+    def test_crawler_files_cover_every_public_page(self):
+        tree = ET.parse(self.output / "sitemap.xml")
+        urls = {node.text for node in tree.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
+        self.assertEqual(urls, {ORIGIN + route for locales in ROUTES.values() for route in locales.values()})
+        self.assertIn(f"Sitemap: {ORIGIN}/sitemap.xml", (self.output / "robots.txt").read_text())
 
     def test_links_assets_and_fragments_resolve(self):
         pages = {
@@ -48,14 +56,16 @@ class BuildTests(unittest.TestCase):
         }
         for path, page in pages.items():
             for tag, attrs in page.elements:
-                self.assertNotIn(tag, {"script", "iframe", "form"})
+                self.assertNotIn(tag, {"iframe", "form"})
+                if tag == "script":
+                    self.assertEqual(attrs, {"type": "application/ld+json"})
                 for key in ("href", "src"):
                     if key not in attrs:
                         continue
                     target = urlsplit(attrs[key])
                     with self.subTest(path=path, target=attrs[key]):
                         if target.scheme:
-                            self.assertEqual(tag, "a")
+                            self.assertIn(tag, {"a", "link"})
                             self.assertIn(target.scheme, {"https", "mailto", "tel"})
                             continue
                         address = target.path or path

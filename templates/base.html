@@ -4,11 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
   <title>{{ page.title }} · Planstunde</title>
   <meta name="description" content="{{ page.description }}">
-  <link rel="alternate" hreflang="{{ alternate }}" href="{{ locale_routes[alternate] }}">
+  <link rel="canonical" href="{{ origin }}{{ locale_routes[lang] }}">
+  {% for language, route in locale_routes.items() %}
+    <link rel="alternate" hreflang="{{ language }}" href="{{ origin }}{{ route }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ origin }}{{ locale_routes.de }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Planstunde">
+  <meta property="og:title" content="{{ page.title }} · Planstunde">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:url" content="{{ origin }}{{ locale_routes[lang] }}">
+  {% if key == "home" %}
+    <meta property="og:image" content="{{ origin }}/assets/timetable-desktop-{{ lang }}.webp">
+    <script type="application/ld+json">{{ app_metadata | tojson }}</script>
+  {% endif %}
   <link rel="icon" href="/assets/planstunde.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/site.css">
 </head>

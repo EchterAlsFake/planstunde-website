@@ -6,7 +6,6 @@ setup = "Einrichtung"
 language = "Sprache"
 legal = "Rechtliche Informationen"
 independent = "Eine unabhängige App für All4Schools."
-draft = "Entwurf für die Designvorschau"
 country = "Deutschland"
 
 [common.header_legal]
@@ -15,16 +14,16 @@ privacy = "Datenschutz"
 terms = "Nutzungsbedingungen"
 
 [home]
-title = "Stundenplan und Vertretungen"
-description = "Planstunde zeigt dir Stundenplan, Vertretungen und Fehlzeiten aus dem All4Schools-Portal deiner Schule."
-headline = "Dein Schultag."
-headline_accent = "Auf einen Blick."
-intro = "Stundenplan, Vertretungen und Fehlzeiten direkt aus dem All4Schools-Portal deiner Schule."
+title = "All4Schools-App für Stundenplan und Fehlzeiten"
+description = "Planstunde ist eine unabhängige App für All4Schools. Melde dich mit deinem Schulkonto an und sieh deinen Stundenplan, Vertretungen, Raumwechsel und Fehlzeiten."
+headline = "Deine App für"
+headline_accent = "All4Schools"
+intro = "Welcher Raum? Fällt eine Stunde aus? Mit Planstunde siehst du die Einträge aus dem All4Schools-Portal deiner Schule auf dem Handy und am Computer."
 cta = "App ansehen"
 availability = "Öffentliche Downloads folgen."
 android_alt = "Android-Tagesansicht mit einer Raumänderung für Englisch und einem Unterrichtsausfall in Physik."
 android_caption = "Tagesansicht auf Android mit Beispieldaten"
-features_heading = "Was Planstunde heute kann"
+features_heading = "Stundenplan und Fehlzeiten aus deinem Schulportal"
 desktop_heading = "Die Woche im Blick."
 desktop_text = "Auf großen Bildschirmen stehen Woche und Tagesplan nebeneinander. Wähle einen Tag und sieh sofort, welche Stunden sich geändert haben."
 key_label = "Beispiele für Änderungen"
@@ -32,10 +31,10 @@ changed = "Raum geändert"
 cancelled = "Stunde fällt aus"
 desktop_alt = "Desktop-Ansicht mit Wochentagen links und dem Stundenplan für Montag rechts."
 desktop_caption = "Wochenübersicht am Desktop mit Beispieldaten"
-setup_heading = "So verbindest du dein Schulkonto"
-setup_intro = "Du brauchst ein eigenes All4Schools-Schulkonto. Welche Daten du siehst, hängt davon ab, was deine Schule freigeschaltet hat."
+setup_heading = "So meldest du dich mit All4Schools an"
+setup_intro = "Planstunde funktioniert an Schulen, die All4Schools nutzen. Verwende dieselben Zugangsdaten wie im Schulportal. Welche Funktionen du siehst, hängt von den Freigaben deiner Schule ab."
 
-portal_scope = "Ausschließlich für All4Schools"
+portal_scope = "Unabhängige Schüler-App"
 community_heading = "Weitere Funktionen brauchen deine Hilfe"
 community_text = "Derzeit unterstützt Planstunde nur Stundenpläne und Fehlzeiten. Noten und weitere Portalbereiche fehlen noch. Sag uns, welche All4Schools-Funktionen deine Schule anbietet und was dir in der App fehlt."
 community_privacy = "Bitte behalte deine Zugangsdaten, Anmeldecodes und Schulunterlagen für dich."
@@ -60,9 +59,9 @@ text = "Die App meldet dich direkt bei deinem Schulportal an. Wenn du möchtest,
 
 [[home.project]]
 title = "Open Source"
-text = "Die App steht unter der GNU AGPL. Der Quellcode dieser Website ist öffentlich zugänglich."
-link_url = "https://github.com/EchterAlsFake/planstunde-website"
-link_text = "Website-Quellcode ansehen"
+text = "Die App steht unter der GNU AGPL. Du kannst den Quellcode der App auf GitHub einsehen."
+link_url = "https://github.com/EchterAlsFake/unofficial-all4schools-app"
+link_text = "App-Quellcode ansehen"
 
 [[home.project]]
 title = "Datenschutzfreundlich"
@@ -70,7 +69,7 @@ text = "Die App verbindet sich direkt mit All4Schools. Gespeicherte Zugangsdaten
 
 [[home.project]]
 title = "Selbst gehostet"
-text = "Die öffentliche Website und optionale Projektdienste sind für den Betrieb auf eigenen Servern ausgelegt, unabhängig von Big-Tech-Hosting."
+text = "Die öffentliche Website und optionale Projektdienste laufen auf eigener Hardware in Deutschland."
 
 [imprint]
 title = "Impressum"
@@ -86,33 +85,68 @@ paragraphs = ["Planstunde ist ein unabhängiges Projekt für Schulkonten bei All
 
 [privacy]
 title = "Datenschutzerklärung"
-description = "Informationen zum Datenschutz bei der Planstunde-Website und zur Abgrenzung zum Schulportal."
-intro = "Diese Erklärung beschreibt den vorgesehenen Betrieb der Planstunde-Website. Die Angaben zum Hosting und zur Protokollierung werden vor dem öffentlichen Start anhand der tatsächlichen Konfiguration ergänzt."
-provider_heading = "Verantwortlicher"
+description = "Wie Planstunde mit deinem All4Schools-Schulkonto, Fehlzeiten, optionalen Diagnosemeldungen und Zugriffen auf diese Website umgeht."
+intro = "Hier erfährst du, welche Daten deine Schule, dein Gerät und die von mir betriebenen Planstunde-Dienste erhalten."
+provider_heading = "Verantwortlicher für Website und Projektdienste"
 
 [[privacy.sections]]
-id = "website"
-heading = "Aufruf der Website"
+id = "schulkonto"
+heading = "Dein Schulkonto"
 paragraphs = [
-  "Beim Abrufen einer Seite verarbeitet die Serverinfrastruktur technische Verbindungsdaten wie deine IP-Adresse und die angeforderte Adresse. Das dient der Auslieferung der Website und dem Schutz vor Störungen und Missbrauch. Dafür ist Art. 6 Abs. 1 lit. f DSGVO als Rechtsgrundlage vorgesehen. Das berechtigte Interesse besteht im sicheren und zuverlässigen Betrieb der Website.",
-  "Für die öffentliche Datenschutzerklärung werden die beteiligten Hostinganbieter und Verarbeitungsorte, die Empfänger der Daten und die tatsächliche Speicherdauer etwaiger Protokolle angegeben. Die statische Vorschau ist cookie- und trackingfrei. Die Sprachwahl ergibt sich aus der aufgerufenen Seitenadresse.",
+  "Du wählst deine Schule aus oder gibst die HTTPS-Adresse ihres All4Schools-Portals ein. Die App merkt sich die Portalauswahl auf deinem Gerät. Benutzername und Passwort gehen bei der Anmeldung direkt an das ausgewählte Portal. Dort entstehen die üblichen Verbindungs- und Anmeldedaten. Für die Verarbeitung durch das Portal und die Berichtigung von Schulunterlagen ist deine Schule dein Ansprechpartner.",
+  "Die App hält das Sitzungstoken und abgerufene Unterrichts- und Fehlzeitendaten für die laufende Sitzung im Arbeitsspeicher. Wenn du Benachrichtigungen einschaltest, ruft sie Änderungen während der aktiven Sitzung regelmäßig direkt beim Portal ab und zeigt Hinweise auf deinem Gerät. Je nach Geräteeinstellungen können diese auf dem Sperrbildschirm erscheinen.",
+  "Du entscheidest, ob du den Schulzugang auf dem Gerät speicherst. Der lokale Tresor verschlüsselt Benutzername und Passwort mit AES-256-GCM; der Schlüssel wird mit Argon2id aus deiner PIN oder Passphrase abgeleitet. Bei biometrischer Entsperrung schützt der Android Keystore oder der iOS-Schlüsselbund einen zusätzlichen Zugang zum Schlüssel. In den Einstellungen kannst du den gespeicherten Zugang löschen. Auf dem Desktop können deine eigenen Backups eine Kopie des verschlüsselten Tresors enthalten.",
+]
+link_url = "https://github.com/EchterAlsFake/unofficial-all4schools-app/blob/main/docs/integration.md"
+link_text = "So funktionieren Anmeldung und lokaler Tresor"
+
+[[privacy.sections]]
+id = "diagnose"
+heading = "Freiwillige Fehlerberichte und Ladezeiten"
+paragraphs = [
+  "Diagnosen sind zunächst ausgeschaltet. Im manuellen Modus löst du jede Übermittlung selbst aus. Im automatischen Modus sendet die App neue Fehler als feste Codes und misst stichprobenartig etwa 1 % der erfolgreichen Stundenplanabrufe im Vordergrund. Einen gleichartigen Fehler meldet sie höchstens einmal pro Minute und Sitzung. Für automatische Meldungen gibt es keine Warteschlange auf der Festplatte.",
+  "Eine Meldung enthält App-Version, Plattform und eine zufällige Ereignis-ID. Ladezeitberichte enthalten zusätzlich die Dauer, Zeitstempel bezogen auf den Versand und neue zufällige Ablaufkennungen. Aus dem Eingangszeitpunkt kann sich ungefähr ergeben, wann du die App benutzt hast. Zugangsdaten, Schuladresse, Unterrichtsinhalte, Fehlzeiten, freie Fehlertexte und dauerhafte Gerätekennungen sind im Bericht nicht enthalten.",
+  "Die Meldungen gehen an meinen selbst gehosteten GlitchTip-Dienst unter errors.ops.echteralsfake.me. Der Zugang verarbeitet die Verbindungs-IP für die Zustellung und entfernt identifizierende HTTP-Header vor der Weitergabe. Für Fehler und Ladezeitereignisse sind 90 Tage Aufbewahrung eingestellt. Die Verarbeitung beruht auf deiner Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Du kannst sie in den Einstellungen jederzeit für die Zukunft widerrufen. Beim Wechsel des Modus verwirft die App eine ausstehende Zeitmessung.",
+]
+link_url = "https://github.com/EchterAlsFake/unofficial-all4schools-app/blob/main/src/all4schools/diagnostics.py"
+link_text = "Datenfelder im Diagnosebericht ansehen"
+
+[[privacy.sections]]
+id = "updates"
+heading = "Updates und API-Labor"
+paragraphs = [
+  "Bei entsprechend ausgestatteten Desktop-Versionen kannst du Updateprüfungen aktivieren. Dann fragt die App signierte Metadaten für den gewählten Kanal bei planstunde.echteralsfake.me ab. Erst wenn du einen Download auswählst, ruft sie das Paket für dein Betriebssystem und deine Prozessorarchitektur ab. Der Server verarbeitet dabei Verbindungsdaten wie bei einem Websiteaufruf. Das Updateprotokoll übermittelt keine Schul-, Konto- oder Gerätekennung.",
+  "Im API-Labor kannst du mit deinem Schulkonto einzeln ausgewählte Portalabfragen testen. Die App zeigt dir die geplanten Abfragen vorab. Die Vorschau beschreibt Felder und Datentypen der Antwort. In der regulären App ist kein Empfänger für solche Berichte eingerichtet; die Vorschau bleibt lokal.",
+]
+link_url = "https://github.com/EchterAlsFake/unofficial-all4schools-app/blob/main/docs/release-services.md"
+link_text = "Optionale Dienste im Quellprojekt"
+
+[[privacy.sections]]
+id = "hosting"
+heading = "Wer die Website ausliefert"
+paragraphs = [
+  "Beim Besuch erreicht deine Verbindung zunächst einen VPS von Privex Inc. in Schweden. Er leitet den verschlüsselten TLS-Datenstrom auf Transportschicht (Layer 4) durch einen WireGuard-Tunnel an meinen Server zu Hause in Deutschland weiter. Erst dort entschlüsselt Caddy die HTTPS-Anfrage und liefert die Seite aus. Privex und die beteiligten Netzbetreiber können für Routing und Sicherheit Verbindungsdaten wie IP-Adressen, Zeitpunkte, Ports und Datenmengen verarbeiten. Mein Internetanbieter Vodafone sieht beim Tunnelverkehr die Privex-Gegenstelle und Transportdaten.",
+  "Die Seiten, Bilder und Stylesheets werden von diesem Server geladen. Die Website setzt keine Cookies und lädt keine Analyse- oder Werbeskripte. Deine Sprache ergibt sich aus der Seitenadresse. Externe Links, etwa zum Quellcode auf GitHub, rufst du selbst auf.",
+]
+link_url = "https://www.privex.io/privacy/"
+link_text = "Datenschutzhinweise von Privex"
+
+[[privacy.sections]]
+id = "statistik"
+heading = "Welche Zugriffe gezählt werden"
+paragraphs = [
+  "Für Auslieferung, Fehleranalyse und eine Statistik über die Nutzung des Angebots verarbeite ich Anfragen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse ist der zuverlässige Betrieb der Website und der Downloads. Das reduzierte Zugriffsprotokoll enthält technische Angaben wie Zeitpunkt, Antwortstatus, Datenmenge, Host und eine grobe Seitenkategorie. Für Verweise wird, soweit vorhanden, eine Herkunftskategorie wie Suchmaschine, GitHub oder eigener Dienst erfasst. Bei Paketabrufen lassen sich Betriebssystem und Architektur aus der angeforderten Datei ableiten.",
+  "Das Statistikprotokoll verwirft IP-Adressen, vollständige Anfrage- und Verweisadressen, Cookies und die ursprünglichen HTTP-Header. Anfragen mit Do Not Track (DNT: 1) oder Global Privacy Control (Sec-GPC: 1) sowie die Diagnose-Endpunkte sind von dieser Zählung ausgenommen. Es gibt keine Besucherkennung. Die Tageszähler werden für 182 UTC-Kalendertage gehalten. Das lokale Protokoll rotiert bei 20 MiB. Für rotierte Dateien gelten höchstens vier Archive und eine Altersgrenze von 24 Stunden; die aktive Datei kann bis zur nächsten Rotation ältere Einträge enthalten.",
 ]
 
 [[privacy.sections]]
 id = "kontakt"
-heading = "Kontakt per E-Mail"
+heading = "Wenn du uns schreibst"
 paragraphs = [
-  "Wenn du an die oben genannte Adresse schreibst, verarbeiten wir deine E-Mail-Adresse, den Inhalt deiner Nachricht und die für die Antwort nötigen Angaben. Die Verarbeitung dient der Bearbeitung deiner Anfrage. Sie erfolgt auf Grundlage unseres berechtigten Interesses, Anfragen zu beantworten (Art. 6 Abs. 1 lit. f DSGVO).",
-  "Die Daten bleiben so lange gespeichert, wie sie für die Bearbeitung und gegebenenfalls für gesetzliche Aufbewahrungspflichten benötigt werden. Bitte wende dich für Fragen zu deinen Schulunterlagen direkt an deine Schule.",
+  "Für Support und Datenschutzanfragen nutze ich Proton Mail der Proton AG in der Schweiz. Verarbeitet werden deine E-Mail-Adresse, technische Zustelldaten, der Inhalt und mitgesendete Anhänge. Zweck und berechtigtes Interesse sind die Beantwortung deiner Anfrage (Art. 6 Abs. 1 lit. f DSGVO). Für die Schweiz besteht ein Angemessenheitsbeschluss der EU-Kommission. Die Korrespondenz bleibt so lange gespeichert, wie sie für die Bearbeitung, gesetzliche Aufbewahrungspflichten oder die Wahrung von Ansprüchen erforderlich ist. Bitte schicke keine Schulpasswörter oder persönlichen Schulunterlagen.",
 ]
-
-[[privacy.sections]]
-id = "app"
-heading = "Planstunde-App und Schulportal"
-paragraphs = [
-  "Bei der Anmeldung sendet die App deine Zugangsdaten direkt an das ausgewählte Schulportal. Im normalen Betrieb bleiben Stundenplan und Fehlzeiten auf deinem Gerät und bei deinem Schulportal. Wenn du den Zugang speicherst, legt die App ihn verschlüsselt auf deinem Gerät ab.",
-  "Diese Vorschau ist vom Schulportal und von den optionalen Diensten der App getrennt. Etwaige künftig aktivierte App-Dienste erhalten vor ihrer Einführung eigene Informationen zur Datenverarbeitung.",
-]
+link_url = "https://proton.me/legal/privacy"
+link_text = "Datenschutz bei Proton"
 
 [[privacy.sections]]
 id = "rechte"

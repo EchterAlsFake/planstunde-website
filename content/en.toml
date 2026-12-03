@@ -6,7 +6,6 @@ setup = "Setup"
 language = "Language"
 legal = "Legal information"
 independent = "An independent app for All4Schools."
-draft = "Draft for the design preview"
 country = "Germany"
 
 [common.header_legal]
@@ -15,16 +14,16 @@ privacy = "Privacy policy"
 terms = "Terms of use"
 
 [home]
-title = "Timetable and substitutions"
-description = "See your timetable, substitutions and absences from your school's All4Schools portal in Planstunde."
-headline = "Your school day."
-headline_accent = "At a glance."
-intro = "Timetable, substitutions and absences straight from your school’s All4Schools portal."
+title = "All4Schools app for your timetable and absences"
+description = "Planstunde is an independent app for All4Schools. Sign in with your school account to see your timetable, substitutions, room changes and recorded absences."
+headline = "Your app for"
+headline_accent = "All4Schools"
+intro = "Changed classrooms? A lesson cancelled? Open Planstunde on your phone or computer to see the timetable and absence records from your school’s All4Schools portal."
 cta = "See the app"
 availability = "Public downloads are coming."
 android_alt = "Android daily agenda showing an English room change and a cancelled physics lesson."
 android_caption = "Daily agenda on Android with sample data"
-features_heading = "What Planstunde supports today"
+features_heading = "Timetable and absences from your school portal"
 desktop_heading = "See the week ahead."
 desktop_text = "On wider screens, the week and daily agenda sit side by side. Pick a day to see which lessons have changed."
 key_label = "Examples of lesson changes"
@@ -32,10 +31,10 @@ changed = "Room changed"
 cancelled = "Lesson cancelled"
 desktop_alt = "Desktop timetable with weekdays on the left and Monday’s agenda on the right."
 desktop_caption = "Week view on desktop with sample data"
-setup_heading = "Connect your school account"
-setup_intro = "You need your own All4Schools school account. The information you see depends on what your school has enabled."
+setup_heading = "How to sign in with All4Schools"
+setup_intro = "Planstunde works with schools that use All4Schools. Use the same sign-in details as on your school portal. The features you see depend on what your school enables."
 
-portal_scope = "Exclusively for All4Schools"
+portal_scope = "Independent student app"
 community_heading = "Help us add more features"
 community_text = "Planstunde currently covers only timetables and absences. Grades and other portal features are still missing. Tell us which All4Schools features your school offers and what you’d like to see in the app."
 community_privacy = "Please keep your passwords, sign-in codes and school records private."
@@ -60,9 +59,9 @@ text = "The app signs you in directly to your school portal. You can choose to s
 
 [[home.project]]
 title = "Open source"
-text = "The app is licensed under the GNU AGPL. The source code for this website is publicly available."
-link_url = "https://github.com/EchterAlsFake/planstunde-website"
-link_text = "View the website source"
+text = "The app is licensed under the GNU AGPL. You can read the app source on GitHub."
+link_url = "https://github.com/EchterAlsFake/unofficial-all4schools-app"
+link_text = "View the app source"
 
 [[home.project]]
 title = "Privacy-friendly"
@@ -70,7 +69,7 @@ text = "The app connects directly to All4Schools. Saved sign-in details stay enc
 
 [[home.project]]
 title = "Self-hosted"
-text = "The public site and optional project services are designed to run on our own servers, independently of Big Tech hosting."
+text = "The public site and optional project services run on our own hardware in Germany."
 
 [imprint]
 title = "Imprint"
@@ -86,33 +85,68 @@ paragraphs = ["Planstunde is an independent project for All4Schools accounts. Co
 
 [privacy]
 title = "Privacy policy"
-description = "Privacy information for the Planstunde website and its relationship to the school portal."
-intro = "This notice describes the intended operation of the Planstunde website. Hosting and logging details will be updated before public launch to reflect the actual configuration."
-provider_heading = "Data controller"
+description = "How Planstunde handles your All4Schools sign-in, absences, optional diagnostics and requests to this website."
+intro = "This notice explains what your school, your device and the Planstunde services I operate receive."
+provider_heading = "Controller for the website and project services"
 
 [[privacy.sections]]
-id = "website"
-heading = "Visiting the website"
+id = "account"
+heading = "Your school account"
 paragraphs = [
-  "When you load a page, the server infrastructure processes connection data such as your IP address and the requested address. This is necessary to deliver the site and protect it from disruption and abuse. The intended legal basis is Article 6(1)(f) of the GDPR. The legitimate interest is running a secure and reliable website.",
-  "The public privacy notice will identify the hosting providers, processing locations, data recipients and actual retention periods for any logs. The static preview is cookie-free and tracker-free. Your language choice is part of the address of the page you visit.",
+  "You select your school or enter the HTTPS address of its All4Schools portal. The app remembers that choice on your device. When you sign in, your username and password go directly to the selected portal, which receives the connection and sign-in information. Contact your school about its processing and any corrections to your school records.",
+  "The app holds the session token and retrieved lesson and absence records in memory for the active session. If you turn on notifications, it periodically checks the portal directly for changes during the session and displays local alerts. They may appear on the lock screen, depending on your device settings.",
+  "Saving your sign-in on the device is optional. The local vault encrypts the username and password with AES-256-GCM and derives the key from your PIN or passphrase using Argon2id. If you enable biometric unlock, Android Keystore or iOS Keychain protects additional access to the key. You can delete the saved sign-in in Settings. On desktop, your own backups may retain a copy of the encrypted vault.",
+]
+link_url = "https://github.com/EchterAlsFake/unofficial-all4schools-app/blob/main/docs/integration.md"
+link_text = "How sign-in and the local vault work"
+
+[[privacy.sections]]
+id = "diagnostics"
+heading = "Optional error reports and load times"
+paragraphs = [
+  "Diagnostics start off. In manual mode you send each report yourself. In automatic mode the app reports new errors as fixed codes and samples about 1% of successful foreground timetable fetches. It attempts to send the same error at most once per minute per session. Automatic reports are not queued on disk.",
+  "A report contains the app version, platform and a fresh random event ID. A timing report also includes the duration, timestamps relative to submission and fresh random trace identifiers. Arrival time can indicate approximately when you used the app. Reports exclude credentials, school addresses, lesson contents, absences, free-text errors and persistent device identifiers.",
+  "Reports go to my self-hosted GlitchTip service at errors.ops.echteralsfake.me. The ingress processes the connection IP for delivery and removes identifying HTTP headers before forwarding the report. Error and timing event retention is set to 90 days. The legal basis is your consent under Article 6(1)(a) GDPR. You can withdraw it at any time in Settings for future processing. Changing modes discards a pending timing.",
+]
+link_url = "https://github.com/EchterAlsFake/unofficial-all4schools-app/blob/main/src/all4schools/diagnostics.py"
+link_text = "See the fields sent in a diagnostic report"
+
+[[privacy.sections]]
+id = "updates"
+heading = "Updates and API Lab"
+paragraphs = [
+  "Desktop builds with an update feed let you enable update checks. The app then requests signed metadata for the chosen channel from planstunde.echteralsfake.me. Selecting a download requests the package for your operating system and CPU architecture. The server processes connection data as it does for a website request. The update protocol sends no school, account or device ID.",
+  "API Lab lets you test specific portal requests using your school account. The app shows the planned requests first. Its preview describes response fields and data types. The standard app has no upload destination for these reports and keeps the preview on your device.",
+]
+link_url = "https://github.com/EchterAlsFake/unofficial-all4schools-app/blob/main/docs/release-services.md"
+link_text = "Optional services in the source repository"
+
+[[privacy.sections]]
+id = "hosting"
+heading = "Who delivers the website"
+paragraphs = [
+  "Your connection first reaches a Privex Inc. VPS in Sweden. It forwards the encrypted TLS stream at the transport layer (Layer 4) through a WireGuard tunnel to my home server in Germany. Caddy decrypts the HTTPS request there and serves the page. Privex and the network operators involved can process connection information such as IP addresses, times, ports and traffic volumes for routing and security. For tunnel traffic, my internet provider Vodafone sees the Privex endpoint and transport metadata.",
+  "Pages, images and stylesheets load from this server. The website sets no cookies and loads no analytics or advertising scripts. The page address determines your language. You choose whether to follow external links, such as links to GitHub.",
+]
+link_url = "https://www.privex.io/privacy/"
+link_text = "Privex privacy policy"
+
+[[privacy.sections]]
+id = "statistics"
+heading = "Which requests count towards statistics"
+paragraphs = [
+  "I process requests to serve the site, investigate faults and understand usage under Article 6(1)(f) GDPR. My legitimate interest is operating a reliable website and download service. The reduced access log contains technical details such as time, response status, byte count, host and a broad page category. Referrals, when available, are classified into sources such as search engines, GitHub or a first-party service. For package downloads, the requested file indicates the operating system and CPU architecture.",
+  "The statistics log discards IP addresses, full request and referral URLs, cookies and original HTTP headers. Requests with Do Not Track (DNT: 1) or Global Privacy Control (Sec-GPC: 1), and requests to diagnostic endpoints, are excluded from these counts. There is no visitor ID. Daily totals are kept for 182 UTC calendar dates. The local log rotates at 20 MiB. Rotated logs have a four-archive limit and a 24-hour age limit; the active file may contain older entries until rotation.",
 ]
 
 [[privacy.sections]]
 id = "contact"
-heading = "Contact by email"
+heading = "When you email us"
 paragraphs = [
-  "If you write to the address above, we process your email address, your message and the information needed to respond. We do so on the basis of our legitimate interest in handling enquiries under Article 6(1)(f) of the GDPR.",
-  "We keep the information for as long as needed to handle your enquiry and meet any applicable legal retention obligations. Contact your school directly about your school records.",
+  "I use Proton Mail from Proton AG in Switzerland for support and privacy enquiries. Your email address, delivery information, message and any attachments are processed so I can reply, on the basis of legitimate interests under Article 6(1)(f) GDPR. Switzerland is covered by a European Commission adequacy decision. Correspondence is kept as long as needed to handle the enquiry, meet legal retention obligations or address legal claims. Please keep school passwords and personal school records out of your message.",
 ]
-
-[[privacy.sections]]
-id = "app"
-heading = "The Planstunde app and your school portal"
-paragraphs = [
-  "When you sign in, the app sends your credentials directly to your selected school portal. During ordinary use, timetable and absence data stay on your device and with your school portal. If you choose to save your sign-in, the app stores it encrypted on your device.",
-  "This preview is separate from school portals and the app’s optional services. Any optional app services enabled in the future will have their own processing information before launch.",
-]
+link_url = "https://proton.me/legal/privacy"
+link_text = "Proton privacy policy"
 
 [[privacy.sections]]
 id = "rights"
